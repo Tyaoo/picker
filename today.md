@@ -1,150 +1,85 @@
-# 每日安全资讯（2026-11-29）
+# 每日安全资讯（2026-11-30）
 
-- Doonsec's feed
-  - [ ] [网安万亿市场是真的吗？](https://mp.weixin.qq.com/s/YdryxHUhLPDT_-cKY3QCWw)
-  - [ ] [代码之外-第一集](https://mp.weixin.qq.com/s/esYm8NmeDPRiM6LMJhC6TQ)
-  - [ ] [【投票】寻找网安最美黑客 第二弹](https://mp.weixin.qq.com/s/XNtwfZnNcYG_pB3JLgpPpw)
-  - [ ] [Reloc 凭什么被叫尾插级，门槛在哪](https://mp.weixin.qq.com/s/ODOURZ1mvJtiGi5x9GHMBg)
-  - [ ] [Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马](https://mp.weixin.qq.com/s/F5RX8n4jsNPr_h9aUh6XIw)
-  - [ ] [自动驾驶环境下对抗性攻击的可行性 BMW](https://mp.weixin.qq.com/s/zH2-5anuGqDvxuu-DOYXCA)
-  - [ ] [在不影响合规性的情况下加速网络安全类型的批准](https://mp.weixin.qq.com/s/T46rWnnMwaQtleBOkToGfw)
-  - [ ] [中央计算SOA全域架构与OTA动态&amp;在役安全（ISMR）实战专项培训2026](https://mp.weixin.qq.com/s/pxWq74p-NRAe4V5FLlkERw)
-  - [ ] [突发！美国空军一云计算平台，遭黑客100%渗透](https://mp.weixin.qq.com/s/Dw5b9ScePNGqPBfFJ4lkQw)
-  - [ ] [突发！Claude 被曝暗中破坏AI研究](https://mp.weixin.qq.com/s/kIyT4ArhrqWFCJa5pdwhkQ)
-  - [ ] [采用泛杂凑函数的消息鉴别码机制Poly1305](https://mp.weixin.qq.com/s/QwgTrjtMdjlkmGN9QdQmtA)
-  - [ ] [这10道AI安全面试题，做AI安全基本离不开](https://mp.weixin.qq.com/s/_0feC9yYV6C8xSTfhLXEyQ)
-  - [ ] [【福利贴】别急着报课：一台免费虚拟机 +鹅厂这个首月免费的API，一个月验证你能不能挣AI的钱](https://mp.weixin.qq.com/s/jGLlbeAf0qZWU9R1_I_6Cg)
-  - [ ] [第十届“强网杯”全国网络安全挑战赛线下赛正式开赛](https://mp.weixin.qq.com/s/C5GEdU3F8nwa8fjvWlHbGw)
-  - [ ] [NSFOCUS旧友记--quack给我五本《夹缝生长》](https://mp.weixin.qq.com/s/uj4RbiypEIlnBsb4rDHDLg)
-  - [ ] [漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞](https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A)
-  - [ ] [上下文完整性验证与隔离](https://mp.weixin.qq.com/s/MZiFs7d10CFSdewop_xFFw)
-  - [ ] [倒计时归零之后：英伟达与“绅士”的十一天](https://mp.weixin.qq.com/s/AZzkiAhWohiblrof541NUQ)
-  - [ ] [揭开一次与 ARTEX 相关的在野攻击行动](https://mp.weixin.qq.com/s/5_VentMulFxbOcdpesQuYA)
-  - [ ] [26美亚个人赛（树莓派除流量）](https://mp.weixin.qq.com/s/V07exA_mIdWg9G67Rvf_xQ)
-  - [ ] [AI 王炸！three.js 开源 3D 拆解模拟器 Skill，一句话让 WorkBuddy 生成 3D 实景教学程序](https://mp.weixin.qq.com/s/FTfFbttSq3JuN-pWVGeyzQ)
-  - [ ] [Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！](https://mp.weixin.qq.com/s/RxidplvlvccIQIyD-su24Q)
-  - [ ] [慧等保是等保合规咨询服务商](https://mp.weixin.qq.com/s/an1XGMP_LMebcxLXkc05zQ)
-  - [ ] [macOS CVE-2026-112430：公开的 PoC 漏洞利用 authd 功能将任何本地帐户转换为 root 帐户](https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g)
-  - [ ] [22岁开源作者倒在阿里转正前一周：如果你有余力，可以帮他一把](https://mp.weixin.qq.com/s/he42kviL8kF8KfYVe1tM3g)
-  - [ ] [不要搞apt | 为什么说开局即结局](https://mp.weixin.qq.com/s/J6eEtJP2xXDsZ5AvNr5now)
-  - [ ] [绕过检测](https://mp.weixin.qq.com/s/-5vNeUOIJM0PH8-fTxmjDg)
-  - [ ] [【安全圈】“微软 2026 最大宕机”事件后，Outlook 和 GitHub 再次反馈出现服务故障](https://mp.weixin.qq.com/s/HapnKOclkTG1KoktC0wFuA)
-  - [ ] [【安全圈】美空军云系统遭黑客入侵，大量战术、人事及后勤相关敏感数据或面临安全威胁](https://mp.weixin.qq.com/s/M_MQANLtZPATdZGL68bMCQ)
-  - [ ] [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息](https://mp.weixin.qq.com/s/CyC_OPEBIbyfZ0fNdfySNQ)
-  - [ ] [AI 安全 | TBL背后，是7×24小时的安全守护](https://mp.weixin.qq.com/s/XzPhh5NRMtE7pIG9oAOGpQ)
-  - [ ] [易班丨网络空间安全学院开展 “赓续长征精神，筑牢网安初心” 主题学习活动](https://mp.weixin.qq.com/s/JzQEycsTZJL36kg7aEI0xg)
-  - [ ] [网络空间安全学院举办“学习习近平法治思想”主题团课比赛](https://mp.weixin.qq.com/s/HYhbGI-qlUC6xKNYzDgh_g)
-  - [ ] [AI赋能安全实战培训来了](https://mp.weixin.qq.com/s/FBfDT7nsjv9Bl2-D-Wdi1A)
-  - [ ] [安卓root方案APatch SELinux_hide mmap ABI漏洞分析](https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw)
-  - [ ] [检测大全：Android 检测对抗源码级实战（配套3大自研工具）](https://mp.weixin.qq.com/s/8YISpSMOXH0oUFDCSTKaFA)
-  - [ ] [中文开发者是粪坑？中外开发者X大战](https://mp.weixin.qq.com/s/eFeb_G1kOuZsSKP4GwuLoQ)
-  - [ ] [大陆集团：从 MK II 微处理器 ABS 到 Argus 车载入侵检测的 Tier 1 安全交付链](https://mp.weixin.qq.com/s/-LsPcPo5q-i4dgJVNRcNWQ)
-  - [ ] [域控与区域控服务间鉴权：SOME/IP、DDS 与访问控制矩阵](https://mp.weixin.qq.com/s/PL_yaLCtc2oFPvPX9xivGg)
-  - [ ] [【安全运营】企业安全运营能力建设](https://mp.weixin.qq.com/s/Ccj4rw7x6vMGLG6qMUsV0A)
-  - [ ] [国家网信办等十一部门联合公布《分布式数字身份互通互认应用规定》](https://mp.weixin.qq.com/s/K8otQZSCXr1t9s3kXt2ljg)
-  - [ ] [国家互联网信息办公室发布《全民数字素养与技能调查报告（2026年）》](https://mp.weixin.qq.com/s/0GdJIDJOEpxJUI0wHXgBoQ)
-  - [ ] [读 19 篇深度学习圣经，我学到的不是算法，是一种解释世界的方法](https://mp.weixin.qq.com/s/NUWqDoWftIsZ39QLBP6tfA)
-  - [ ] [[工具推荐]AI 自主渗透测试系统.从一句话目标到可交付漏洞报告-白泽 BaiZe](https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA)
-  - [ ] [AWS让AI当\"黑客\"正式上岗：一天能干完过去一个月的渗透测试](https://mp.weixin.qq.com/s/J_TYIFTfVTBXvbrl2zhvuQ)
-  - [ ] [别被 AI 热度骗了：拆解 Agent 行业、AI 岗位与企业刚需](https://mp.weixin.qq.com/s/0UCzsKhLuzoWtv21KwIkBQ)
-  - [ ] [把 Claude Code 变成漏洞猎手｜Claude-BugHunter 开源安全技能包详解](https://mp.weixin.qq.com/s/9yA9GO8HCZ-eTn8vG16MRg)
-  - [ ] [攻防技战术动态一周更新 - 20261123](https://mp.weixin.qq.com/s/QI23yFXFsuigT2q_fCQDwg)
-  - [ ] [ZeroHunter｜AI 赋能代码安全审计，高效挖掘潜藏漏洞](https://mp.weixin.qq.com/s/p4asi01-ZZLFEn76ymjQuA)
-  - [ ] [ChiXiao（赤霄）｜面向红队与渗透测试人员的本地化桌面攻防工作台](https://mp.weixin.qq.com/s/Q-Mg1wxXqXSAm_gpY2334g)
-  - [ ] [PivotHub 链透中枢｜面向 CTF 多层内网场景的开源渗透辅助工具](https://mp.weixin.qq.com/s/k-NGr7sS_WKARD9mQ_tFUA)
-  - [ ] [悟空外卖再次被曝窃取虚拟货币：苹果警告 App 存在恶意功能，SparkCat 木马再现](https://mp.weixin.qq.com/s/5d0j91B1XNB0JsIO_40IrQ)
-  - [ ] [Web 缓存投毒：一个人下毒，所有人中毒](https://mp.weixin.qq.com/s/8qL77FxTxbYtR3ubJ3bTGQ)
-  - [ ] [银狐情报｜样本投放周六静默但十个C2端点全在线:杀软反杀新招写入系统策略白名单,月报TTP全量入库](https://mp.weixin.qq.com/s/ZTmK2HxzU00ZlXfXVDfMhw)
-  - [ ] [美国空军旗舰云平台Cloud One据称遭黑客入侵](https://mp.weixin.qq.com/s/mt-oPyS19cnEF2Cw8CPJpA)
-  - [ ] [【靶机实战】HTB Blackfield，一台 Windows 域控的完整沦陷](https://mp.weixin.qq.com/s/WwYmus9qHC-yMcRbAa3tUQ)
-  - [ ] [1700 star的开源神器：一个界面装下 ping、nmap、dig 和测速](https://mp.weixin.qq.com/s/VTe9u043Jy_F81QfhLnVLw)
-  - [ ] [利用业务特性绕过各种过滤+CSP实现XSS获取$3,000赏金](https://mp.weixin.qq.com/s/2E66fsQUnB_1seomvlGL6g)
-  - [ ] [秦安：股票大涨，周末带着全家来消费！一条红船走来的共产党人，一定可以搞好中国股市](https://mp.weixin.qq.com/s/iza1pKDJiKxyr3Cnax-vAw)
-  - [ ] [Scott Aaronson 和最近关于 P=NP 的传言](https://mp.weixin.qq.com/s/LzspfDI0b9BEu8noM4Mpxg)
-  - [ ] [Kubernetes 配置风险: 应用构建时带进镜像的密钥](https://mp.weixin.qq.com/s/Gkk4UPu4gfrVBsf_Qum1EQ)
-  - [ ] [OriginOS 7 十二月更新，机型都排在哪一波](https://mp.weixin.qq.com/s/myhlk8DDdB07h0UydHAv-w)
-  - [ ] [喜报｜2026衡阳护网，砺鉴出鞘队拿下线下攻击队三等奖](https://mp.weixin.qq.com/s/O_5Yo3noTae-T_0R51LNlQ)
-  - [ ] [3672万元！51个安全项目两日集中定标](https://mp.weixin.qq.com/s/aT5BLDzPDe8yQqNrsKAelQ)
-  - [ ] [想靠AI挖洞，基础到底按什么顺序学？别瞎啃书](https://mp.weixin.qq.com/s/Z0Hl9D7H5WaCXS_9mFPALQ)
-  - [ ] [AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞](https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ)
-  - [ ] [134页网络安全知识库](https://mp.weixin.qq.com/s/bOVltgCgSxdlD0tIvDzrDA)
-  - [ ] [安全能力重构 | D037篇 MITRE ATT&amp;CK的战术和技术有什么区别](https://mp.weixin.qq.com/s/U7khjx-cB2o7gJgQYb-Tzg)
-  - [ ] [DAY 53 · 每天学一个 Kali 工具Crunch：别再背现成字典了，按字符集×长度生成专属 Wordlist](https://mp.weixin.qq.com/s/Jj2NnJI7rUzdQSTcc6BwTA)
-  - [ ] [秦安：几乎不可思议！美军一个装甲旅被“全歼”，乌克兰无人机模拟对抗大显神威](https://mp.weixin.qq.com/s/i_iHJk8hVXuFSYuVUEHRmA)
-  - [ ] [中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心](https://mp.weixin.qq.com/s/gHshgABLz0NpH5r8soRaRQ)
-  - [ ] [8分钟拿下域控的AI已开源](https://mp.weixin.qq.com/s/cTVJrfmxqE1DKmRgf5mJqA)
-  - [ ] [赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28)](https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw)
-  - [ ] [特工行动指南：怎么制造一个不存在的身份？](https://mp.weixin.qq.com/s/c3ix-cmvGCvnwtVItfW3IQ)
-  - [ ] [「MCP网关+AI Agent权限拆解：5千星开源Coral，每次工具调用先过策略、凭证不进沙箱」](https://mp.weixin.qq.com/s/Y3vmdOlM-zeapHX3Ce097A)
-  - [ ] [你们个人养老金赚钱了吗](https://mp.weixin.qq.com/s/8crUNG33H4c6n6k15YWm0w)
+- 博客
+  - [ ] [E: Unable to locate package libgpgme11](https://dyrnq.com/e-unable-to-locate-package-libgpgme11/)
+  - [ ] [JDK21 –add-opens –add-exports](https://dyrnq.com/jdk21-add-opens-add-exports/)
 - HackerNoon
-  - [ ] [500 Blog Posts To Learn About Cryptocurrency Investment](https://hackernoon.com/500-blog-posts-to-learn-about-cryptocurrency-investment?source=rss)
-  - [ ] [Why Your PyTorch Tensor Changes When You Edit the NumPy Array](https://hackernoon.com/why-your-pytorch-tensor-changes-when-you-edit-the-numpy-array?source=rss)
-  - [ ] [Your AI Fraud Filter Might Be Flagging the Wrong Messages](https://hackernoon.com/your-ai-fraud-filter-might-be-flagging-the-wrong-messages?source=rss)
-  - [ ] [I Taught a Small Model To Say No to My Smart Home](https://hackernoon.com/i-taught-a-small-model-to-say-no-to-my-smart-home?source=rss)
-  - [ ] [The HackerNoon Newsletter: 18 Reports of Jellyfish-Shaped Objects Floating in the Sky (11/28/2026)](https://hackernoon.com/11-28-2026-newsletter?source=rss)
-  - [ ] [deepset Owns Extractive QA: 102 Question-Answering Models Ranked by Downloads](https://hackernoon.com/deepset-owns-extractive-qa-102-question-answering-models-ranked-by-downloads?source=rss)
-  - [ ] [71 Blog Posts To Learn About Cryptocurrencies](https://hackernoon.com/71-blog-posts-to-learn-about-cryptocurrencies?source=rss)
-  - [ ] [The TechBeat: Guido van Rossum: The Rise and Fall of Python's Benevolent Dictator (11/28/2026)](https://hackernoon.com/11-28-2026-techbeat?source=rss)
-  - [ ] [A Cereal Box Whistle Once Hacked AT&T. Your AI Agent Has the Same Bug](https://hackernoon.com/a-cereal-box-whistle-once-hacked-atandt-your-ai-agent-has-the-same-bug?source=rss)
-  - [ ] [Moving Proof-of-Assay’s Explanation Layer to Nosana With Ollama and Qwen2.5](https://hackernoon.com/moving-proof-of-assays-explanation-layer-to-nosana-with-ollama-and-qwen25?source=rss)
-  - [ ] [I Tested Google's ARTEMIS: Can AI Agents Really Automate Android Testing?](https://hackernoon.com/i-tested-googles-artemis-can-ai-agents-really-automate-android-testing?source=rss)
-  - [ ] [How I Built a First-Party Analytics Platform With Next.js Edge Middleware](https://hackernoon.com/how-i-built-a-first-party-analytics-platform-with-nextjs-edge-middleware?source=rss)
-  - [ ] [500 Blog Posts To Learn About Crypto](https://hackernoon.com/500-blog-posts-to-learn-about-crypto?source=rss)
-  - [ ] [Enterprises Are Scaling AI Faster Than They Can Control It](https://hackernoon.com/enterprises-are-scaling-ai-faster-than-they-can-control-it?source=rss)
-- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
-  - [ ] [YOLO：从0到1 游戏视觉推理模型的完整制作流程](https://blog.upx8.com/YOLO-0-1)
+  - [ ] [152 Blog Posts To Learn About Cryptocurrency Trading](https://hackernoon.com/152-blog-posts-to-learn-about-cryptocurrency-trading?source=rss)
+  - [ ] [What I Miss About Writing Code by Hand](https://hackernoon.com/what-i-miss-about-writing-code-by-hand?source=rss)
+  - [ ] [AI Is Making Programming Faster but Potentially Less Rewarding](https://hackernoon.com/ai-is-making-programming-faster-but-potentially-less-rewarding?source=rss)
+  - [ ] [The HackerNoon Newsletter: Can Open-Source PII Filters Protect Documents Sent to LLMs? (11/29/2026)](https://hackernoon.com/11-29-2026-newsletter?source=rss)
+  - [ ] [What Missing Asset Data Does to a Vulnerability Queue: Lessons from a 100-Seed Test](https://hackernoon.com/what-missing-asset-data-does-to-a-vulnerability-queue-lessons-from-a-100-seed-test?source=rss)
+  - [ ] [Enforcing Observability Contracts in CI/CD With Open Policy Agent](https://hackernoon.com/enforcing-observability-contracts-in-cicd-with-open-policy-agent?source=rss)
+  - [ ] [307 Blog Posts To Learn About Cryptocurrency Top Story](https://hackernoon.com/307-blog-posts-to-learn-about-cryptocurrency-top-story?source=rss)
+  - [ ] [The TechBeat: 45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats and Builds Charts (11/29/2026)](https://hackernoon.com/11-29-2026-techbeat?source=rss)
+  - [ ] [The $6.3 Billion Binance Hack Exposes a Deeper Problem With Privileged Access](https://hackernoon.com/the-$63-billion-binance-hack-exposes-a-deeper-problem-with-privileged-access?source=rss)
+  - [ ] [The Bullwhip Effect Is Wrecking Your Sales Hiring Plan](https://hackernoon.com/the-bullwhip-effect-is-wrecking-your-sales-hiring-plan?source=rss)
+  - [ ] [Lune.fi Launches $500,000+ Daily Insurance Fund Verifiable On-Chain](https://hackernoon.com/lunefi-launches-$500000-daily-insurance-fund-verifiable-on-chain?source=rss)
+  - [ ] [Can Open-Source PII Filters Protect Documents Sent to LLMs?](https://hackernoon.com/can-open-source-pii-filters-protect-documents-sent-to-llms?source=rss)
+  - [ ] [Why stolen encrypted data can keep costing a company years after a breach](https://hackernoon.com/why-stolen-encrypted-data-can-keep-costing-a-company-years-after-a-breach?source=rss)
+  - [ ] [How to connect JAFX to Claude and GPT Astra over MCP](https://hackernoon.com/how-to-connect-jafx-to-claude-and-gpt-astra-over-mcp?source=rss)
+  - [ ] [Vladimir Sadkov on Robotics in the Gulf: Why Global Technology Needs Local Engineering](https://hackernoon.com/vladimir-sadkov-on-robotics-in-the-gulf-why-global-technology-needs-local-engineering?source=rss)
+  - [ ] [The Next AI Data Opportunity May Already Be Inside Your Work Stack](https://hackernoon.com/the-next-ai-data-opportunity-may-already-be-inside-your-work-stack?source=rss)
+  - [ ] [Mithril: Building the Next Generation of Affordable AI-Powered Drone Detection Technology](https://hackernoon.com/mithril-building-the-next-generation-of-affordable-ai-powered-drone-detection-technology?source=rss)
+  - [ ] [Why I Run Temporal on an £8 Hetzner Server Instead of Relying on Cron Jobs](https://hackernoon.com/why-i-run-temporal-on-an-pound8-hetzner-server-instead-of-relying-on-cron-jobs?source=rss)
+  - [ ] [What Ancient Philosophy Can Teach Us About AI Consciousness](https://hackernoon.com/what-ancient-philosophy-can-teach-us-about-ai-consciousness?source=rss)
+  - [ ] [Prisma vs. Drizzle: What I Learned After Six Months in Production](https://hackernoon.com/prisma-vs-drizzle-what-i-learned-after-six-months-in-production?source=rss)
+- Microsoft Security Blog
+  - [ ] [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)
 - 奇客Solidot–传递最新科技情报
-  - [ ] [图书作者指控英伟达做种盗版电子书](https://www.solidot.org/story?sid=86020)
-  - [ ] [前沿 AI 实验室可能找到了 RSA 的弱点](https://www.solidot.org/story?sid=86019)
-  - [ ] [能在PC上启动的 Lisp machine 仅 7KB 还带个打方块](https://www.solidot.org/story?sid=86018)
-  - [ ] [科学家用海鸟监视关闭 AIS 信号的船只](https://www.solidot.org/story?sid=86016)
-- obaby 𝐢‍𝐧⃝ void
-  - [ ] [QQ群用户清理情况说明](https://zhongxiaojie.cn/post/2526/)
-- 看雪学苑
-  - [ ] [检测大全：Android 检测对抗源码级实战（配套3大自研工具）](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=2&sn=dbce1e15992286f8f4310873235a8e1d)
-  - [ ] [安卓root方案APatch SELinux_hide mmap ABI漏洞分析](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=1&sn=1414b6655d95ee3d6f624881d5d53838)
-- 皮相
-  - [ ] [Scott Aaronson 和最近关于 P=NP 的传言](https://mp.weixin.qq.com/s?__biz=MzI0NDA5MDYyNA==&mid=2648257372&idx=1&sn=fc47b57d3e39406425e53516f7975e3b)
-- 青衣十三楼飞花堂
-  - [ ] [NSFOCUS旧友记--quack给我五本《夹缝生长》](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490108&idx=1&sn=6486a216a9a637fa1cdd87209f48863d)
-- 安全研究GoSSIP
-  - [ ] [PRISM 2027 征稿通知 | 第二届攻击溯源与智能安全推理研讨会](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502623&idx=1&sn=cbd686bda81b05b88f129502a722e672)
+  - [ ] [天文学家在月球表面下发现巨大隧道证据](https://www.solidot.org/story?sid=86022)
+  - [ ] [逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持](https://www.solidot.org/story?sid=86021)
+- 我的安全视界观
+  - [ ] [AI渗透太强，十余人深夜加班填坑](https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488314&idx=1&sn=f77d86a36db5bbe920319b2156e6321d)
 - 黑鸟
-  - [ ] [Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190122&idx=1&sn=152c0bbf2cac561d537296f3073b1af7)
-- 安全圈
-  - [ ] [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=3&sn=46634675de8f39447d57e414df66d303)
-  - [ ] [【安全圈】美空军云系统遭黑客入侵，大量战术、人事及后勤相关敏感数据或面临安全威胁](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=2&sn=2fe8bfc781ec52cfe9f89a05c440ace1)
-  - [ ] [【安全圈】“微软 2026 最大宕机”事件后，Outlook 和 GitHub 再次反馈出现服务故障](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=1&sn=6bf9da482c8a864832eb8b0639faf4fd)
-- 中国信息安全
-  - [ ] [中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268809&idx=1&sn=074c1c3479b07a517854b1691139564f)
+  - [ ] [当 AI 公司破产后，聊天记录数据何去何从](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190132&idx=1&sn=eec0b80825cab5e1f765814bf70523ad)
 - 安全分析与研究
-  - [ ] [上下文完整性验证与隔离](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497356&idx=1&sn=fb4f0a45b82d49eb1257a28ced134c39)
-- 极客公园
-  - [ ] [AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117543&idx=1&sn=ac03f5c1a0a62e978167ba2c0c428fa2)
-- 刘拾柒的个人博客
-  - [ ] [普通人也能用透 Bitwarden：自动填充、密码共享与安全设置清单](https://blog.diqigan.cn/posts/coding/maintenance/vaultwarden-bitwarden-usage.html)
-  - [ ] [笔记里的密码不敢喂 AI？我借 AI 搭了套 Vaultwarden 密码库](https://blog.diqigan.cn/posts/coding/maintenance/vaultwarden-deploy-guide.html)
+  - [ ] [Agent目标劫持对抗性防御](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497357&idx=1&sn=3f161b42f0e108179133f9fd17b452cc)
+- 安全圈
+  - [ ] [【安全圈】黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=3&sn=5485b99eeac2ab6ba513f302c553b4f2)
+  - [ ] [【安全圈】电子政务平台 DIGIT 曝出严重 SQL 注入漏洞](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566)
+  - [ ] [【安全圈】教育系统内鬼出卖3.5万学生信息 黑产链条被斩断](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=1&sn=d9c7979b5b8b4b19ab8ccc7ca2f01724)
+- 安全研究GoSSIP
+  - [ ] [ACM CCS 2026 参会小记（番外篇）：从 CCS 会场到荷兰街头](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502667&idx=2&sn=52d5c57058b9ed512bc862d9a3f0cf45)
+  - [ ] [广义黎曼猜想会梦到RSA吗](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502667&idx=1&sn=2c80447e7fa7c62a4ff24e4bb31c91dd)
+- 安全行者老霍
+  - [ ] [AI 在渗透测试中的使用调查](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247486974&idx=1&sn=86abea92368ac35655ace7c4e7d6891e)
 - 丁爸 情报分析师的工具箱
-  - [ ] [【资料】湾湾军事期刊文献汇总分析报告（26年10月）](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158121&idx=1&sn=b23bac67fcafc1170f255aae18e81fa1)
-- LiesAuer's Blog
-  - [ ] [某 AI 生图网站无限薅羊毛 + 无水印生图](https://www.liesauer.net/blog/post/1052.html)
+  - [ ] [【开源报告】印度研究与分析室（R&AW）深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158134&idx=1&sn=856705bb1136feb96b00d529e3decb82)
+  - [ ] [【开源报告】印度情报改革深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158126&idx=1&sn=a490aa27a592713dbc8b2b90a87b8cd2)
+- 极客公园
+  - [ ] [造物 100 #15｜钓鱼前先让机器人找鱼窝、洗烘消杀一台搞定的洗鞋机器人、手把手教你打高尔夫的 AI 教练](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117564&idx=1&sn=ec3d62c1a638b3e48761e1f0ef9d9488)
+  - [ ] [谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117559&idx=1&sn=96f8f6c4a72174e41b8ef0da516b4b15)
+- KAIX.IN
+  - [ ] [顺时针、逆时针](https://kaix.in/2026/1129/)
+- 老范讲故事｜AI、大模型与商业世界的故事
+  - [ ] [尊界V800照常卖，懂车帝为什么输了？](https://lukefan.com/2026/11/29/dongchedi-maextro-v800-brake-test/)
+- 种瓜
+  - [ ] [Six Math Essentials](http://wwj718.github.io/post/%E8%AF%BB%E4%B9%A6/six-math-essentials/)
+- Yiran's Blog
+  - [ ] [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/)
+- Nicksxs's Blog
+  - [ ] [PageIndex、向量 RAG 和 BM25：三种文档检索思路有什么区别](https://nicksxs.me/2026/11/29/PageIndex-%E6%99%AE%E9%80%9A%E5%90%91%E9%87%8FRAG%E4%B8%8EBM25-%E4%B8%89%E7%A7%8D%E6%96%87%E6%A1%A3%E6%A3%80%E7%B4%A2%E6%80%9D%E8%B7%AF%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB/)
+- Innei
+  - [ ] [关于破冰、同频与感情](https://innei.in/notes/222)
+- Origin
+  - [ ] [【记录】ChatGPT 评估的我的盖洛普优势](https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/)
 - SEISAMUSE
-  - [ ] [墨水香薰铺](https://www.seis-jun.xyz/blog/2026-11-28-Shop-of-ink-and-incense.html)
-- 欧雷流
-  - [ ] [我的 AI 外包实战：用数字员工做项目的一人公司](https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/)
-- CodeChina · Tinyfool
-  - [ ] [英语口语不流利，我是怎么做 YouTube 英文视频的](https://codechina.org/2026/11/make-english-youtube-videos)
+  - [ ] [若智](https://www.seis-jun.xyz/blog/2026-11-29-retard.html)
+  - [ ] [风骚律师s02e10](https://www.seis-jun.xyz/blog/2026-11-29-better-call-saul-s02e10.html)
+  - [ ] [风骚律师s02e09](https://www.seis-jun.xyz/blog/2026-11-29-better-call-saul-s02e09.html)
+  - [ ] [永不当爹](https://www.seis-jun.xyz/blog/2026-11-29-never-play-Dad.html)
+- Jack Liu博客-RSS订阅
+  - [ ] [009为什么一定要努力上岸？](https://www.jack-liu.com/post-679.html)
 - 年华转瞬
-  - [ ] [Pensieve: 2611](https://xiaket.github.io/2026/pensieve-2611.html)
-- 浪里歌德
-  - [ ] [那就叫“浪里歌德”吧](https://hin.cool/posts/bylonelygod.html)
-- Markon Review
-  - [ ] [2026 年 11 月新作盘点](https://markonreview.com/2026/11/28/2026-nov-upcoming-games/)
-- I'm OWenT
-  - [ ] [跨平台服务端通信库（libatbus）新版本设计的性能测试](//owent.net/2026/2615.html)
-- 游研社
-  - [ ] [策划下场亲自当教官，为了让硬核战术射击走向更多人](https://www.yystv.cn/p/14682)
-  - [ ] [200余款游戏齐聚！12月18日，来上海逛2026星图游戏嘉年华](https://www.yystv.cn/p/14683)
-- 愆伏
-  - [ ] [你是在使用 AI，还是在向 AI 许愿？](https://www.tortorse.com/archives/using-ai-or-making-wishes/)
+  - [ ] [写小工具App已经容易到不像话了](https://xiaket.github.io/2026/mygo.html)
+- 墙外看
+  - [ ] [【PrivateVPN怎么样】PrivateVPN中国详细使用测评](https://qiangwaikan.com/private-review/)
+  - [ ] [【蓝灯怎么样】蓝灯还能用吗？蓝灯中国测评](https://qiangwaikan.com/lantern/)
+  - [ ] [【NordVPN怎么样】NordVPN中国详细使用测评](https://qiangwaikan.com/nord-review/)
+  - [ ] [【Surfshark怎么样】Surfshark中国详细使用测评](https://qiangwaikan.com/surfshark-review/)
+  - [ ] [【PureVPN怎么样】PureVPN中国详细使用测评](https://qiangwaikan.com/pure-review/)
+- 陈少文的网站
+  - [ ] [大模型是一个三维数字生物](https://www.chenshaowen.com/blog/llm-3d-digital-organism.html)
+- Lowin Li
+  - [ ] [vibe coding就是崇祯模拟器](https://lowin.li/posts/2026/11/29/vibe-coding-jiu-shi-chong-zhen-mo-ni-qi/)
