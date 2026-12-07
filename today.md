@@ -1,81 +1,90 @@
-# 每日安全资讯（2026-12-06）
+# 每日安全资讯（2026-12-07）
 
 - HackerNoon
-  - [ ] [I Am the Phoenix](https://hackernoon.com/i-am-the-phoenix?source=rss)
-  - [ ] [87 Blog Posts To Learn About Eth](https://hackernoon.com/87-blog-posts-to-learn-about-eth?source=rss)
-  - [ ] [The Optimization Integrity Framework for Product Experiments](https://hackernoon.com/the-optimization-integrity-framework-for-product-experiments-fh9lf76?source=rss)
-  - [ ] [AI-Powered Cyberattacks Are Exposing the Limits of Enterprise Identity Security](https://hackernoon.com/ai-powered-cyberattacks-are-exposing-the-limits-of-enterprise-identity-security?source=rss)
-  - [ ] [Tokenized Assets Have a Buyer Problem, and AI Agents May Be the Ones to Solve It](https://hackernoon.com/tokenized-assets-have-a-buyer-problem-and-ai-agents-may-be-the-ones-to-solve-it?source=rss)
-  - [ ] [AI Monolith vs. Micro-Model Pods: 85% Lower Latency](https://hackernoon.com/ai-monolith-vs-micro-model-pods-85percent-lower-latency?source=rss)
-  - [ ] [How I Use AI Interviews With Dynamic Follow-Up Questions](https://hackernoon.com/how-i-use-ai-interviews-with-dynamic-follow-up-questions?source=rss)
-  - [ ] [The 2027 Software Stack: What Should Be Human, Deterministic, or AI-Driven?](https://hackernoon.com/the-2027-software-stack-what-should-be-human-deterministic-or-ai-driven?source=rss)
-  - [ ] [The HackerNoon Newsletter: The Last Human Release of SQLite (12/5/2026)](https://hackernoon.com/12-5-2026-newsletter?source=rss)
-  - [ ] [The Jevons Paradox Is Eating AI and Efficiency Will Not Save Us](https://hackernoon.com/the-jevons-paradox-is-eating-ai-and-efficiency-will-not-save-us?source=rss)
-  - [ ] [Your CRM Lead Status Is Not Google's LSA Lead Rating: The Enum Mapping Problem](https://hackernoon.com/your-crm-lead-status-is-not-googles-lsa-lead-rating-the-enum-mapping-problem?source=rss)
-  - [ ] [VoiceStudio and whisper.cpp Lead 100 Speech Recognition Tools](https://hackernoon.com/voicestudio-and-whispercpp-lead-100-speech-recognition-tools?source=rss)
-  - [ ] [Treating App Store Review Like a Build Step](https://hackernoon.com/treating-app-store-review-like-a-build-step?source=rss)
-  - [ ] [225 Blog Posts To Learn About Enterthemetaverse](https://hackernoon.com/225-blog-posts-to-learn-about-enterthemetaverse?source=rss)
-  - [ ] [Running iOS CI on a Mac mini you already own](https://hackernoon.com/running-ios-ci-on-a-mac-mini-you-already-own?source=rss)
-  - [ ] [The TechBeat: The HackerNoon Newsletter: Why Your NumPy Array Changed After Preprocessing (Views vs Copies in ML) (11/15/2026) (12/5/2026)](https://hackernoon.com/12-5-2026-techbeat?source=rss)
-  - [ ] [Trusting AI-written code without reading every line](https://hackernoon.com/trusting-ai-written-code-without-reading-every-line?source=rss)
-  - [ ] [CAC Payback Is Usually Calculated Wrong. Here's the Version Finance Will Accept.](https://hackernoon.com/cac-payback-is-usually-calculated-wrong-heres-the-version-finance-will-accept?source=rss)
-  - [ ] [Killing Our Shared Staging Server: How We Built On-Demand Ephemeral Environments for Every PR](https://hackernoon.com/killing-our-shared-staging-server-how-we-built-on-demand-ephemeral-environments-for-every-pr?source=rss)
-  - [ ] [The Execution Problem in Agentic Lending](https://hackernoon.com/the-execution-problem-in-agentic-lending?source=rss)
-- InfoSec Write-ups - Medium
-  - [ ] [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
-  - [ ] [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
-  - [ ] [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
-- Bug Bounty in InfoSec Write-ups on Medium
-  - [ ] [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d--bug_bounty)
+  - [ ] [500 Blog Posts To Learn About Ethereum](https://hackernoon.com/500-blog-posts-to-learn-about-ethereum?source=rss)
+  - [ ] [Deconstructing the Attention Mechanism: How Queries, Keys, and Values (Q, K, V) Work](https://hackernoon.com/deconstructing-the-attention-mechanism-how-queries-keys-and-values-q-k-v-work?source=rss)
+  - [ ] [PostgreSQL Committed Migration 2: Why Did the Go Runner Report Zero?](https://hackernoon.com/postgresql-committed-migration-2-why-did-the-go-runner-report-zero?source=rss)
+  - [ ] [Design Your Contact Form Like the Distributed System It is](https://hackernoon.com/design-your-contact-form-like-the-distributed-system-it-is?source=rss)
+  - [ ] [Modernising COBOL Banking Systems Without Rewriting Everything](https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything?source=rss)
+  - [ ] [Managing GitHub Copilot Capacity With Spec-Driven Development](https://hackernoon.com/managing-github-copilot-capacity-with-spec-driven-development?source=rss)
+  - [ ] [The HackerNoon Newsletter: AI Monolith vs. Micro-Model Pods: 85% Lower Latency (12/6/2026)](https://hackernoon.com/12-6-2026-newsletter?source=rss)
+  - [ ] [Testing Access Token Revocation in Microsoft Entra ID and Microsoft Graph](https://hackernoon.com/testing-access-token-revocation-in-microsoft-entra-id-and-microsoft-graph?source=rss)
+  - [ ] [Under 1B Parameters, 716M Downloads a Month: Top 150 Tiny Text Models Ranked](https://hackernoon.com/under-1b-parameters-716m-downloads-a-month-top-150-tiny-text-models-ranked?source=rss)
+  - [ ] [Designing Semantically Correct AI Tool Responses With WebMCP](https://hackernoon.com/designing-semantically-correct-ai-tool-responses-with-webmcp?source=rss)
+  - [ ] [The TechBeat: DeepSeek's Super-Agent Moves the Attention Bottleneck From Your Feed to Your Agents (12/6/2026)](https://hackernoon.com/12-6-2026-techbeat?source=rss)
+  - [ ] [97 Blog Posts To Learn About Ethereum Top Story](https://hackernoon.com/97-blog-posts-to-learn-about-ethereum-top-story?source=rss)
+  - [ ] [A Visual Guide to Word Embeddings, Cosine Similarity, and Vector Arithmetic](https://hackernoon.com/a-visual-guide-to-word-embeddings-cosine-similarity-and-vector-arithmetic?source=rss)
+  - [ ] [Your Voice Agent Is Slow Because It Waits Its Turn](https://hackernoon.com/your-voice-agent-is-slow-because-it-waits-its-turn?source=rss)
+  - [ ] [Java4Shell (CVE-2026-114938): Affected Systems, Detection, and Mitigation](https://hackernoon.com/java4shell-cve-2026-114938-affected-systems-detection-and-mitigation?source=rss)
+  - [ ] [Validating Teradata-to-Snowflake Migrations With Replayable S3 Snapshots](https://hackernoon.com/validating-teradata-to-snowflake-migrations-with-replayable-s3-snapshots?source=rss)
+  - [ ] [The 2027 AI Search Playbook: 7 Ways to Become Part of the Answer](https://hackernoon.com/the-2027-ai-search-playbook-7-ways-to-become-part-of-the-answer?source=rss)
+  - [ ] [Always Ask for Gross Revenue Retention Before Net Revenue Retention](https://hackernoon.com/always-ask-for-gross-revenue-retention-before-net-revenue-retention?source=rss)
+  - [ ] [What AI Has Actually Broken in Cryptography So Far](https://hackernoon.com/what-ai-has-actually-broken-in-cryptography-so-far?source=rss)
+  - [ ] [How I Built a Lightweight Vertical Carousel With React and CSS Scroll-Snap](https://hackernoon.com/how-i-built-a-lightweight-vertical-carousel-with-react-and-css-scroll-snap?source=rss)
 - 奇客Solidot–传递最新科技情报
-  - [ ] [比特币币值跌至 4.1 万美元左右](https://www.solidot.org/story?sid=86088)
-  - [ ] [天问二号完成首次小行星采样](https://www.solidot.org/story?sid=86087)
-  - [ ] [加州居民有权要求与大公司的真人客服对话](https://www.solidot.org/story?sid=86086)
-  - [ ] [椭圆曲线加密标准 ECC P-256 确认存在弱点](https://www.solidot.org/story?sid=86085)
-  - [ ] [Meta 允许美国青少年退出 Instagram 算法推荐信息流](https://www.solidot.org/story?sid=86084)
-- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
-  - [ ] [Qwen4-35B-A3B 本地部署完整指南：百万上下文、多模态](https://blog.upx8.com/Qwen4-35B-A3B)
-  - [ ] [3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程](https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan)
-- 黑鸟
-  - [ ] [二手5G路由器到手竟自带陌生人的Tailscale后门](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190247&idx=1&sn=762762c6bfb166e7093c204857461d66)
+  - [ ] [ESA 寻求启动自己的载人航天计划](https://www.solidot.org/story?sid=86091)
+  - [ ] [考古学家称发现亚历山大大帝的陵墓](https://www.solidot.org/story?sid=86090)
+  - [ ] [Linux 5.x 系列内核终止支持](https://www.solidot.org/story?sid=86089)
+- 赵武的自留地
+  - [ ] [AI网络攻防的拐点已经到来](https://mp.weixin.qq.com/s?__biz=MjM5NDQ5NjM5NQ==&mid=2651626512&idx=1&sn=733ebbd5d1b8cf3d44420c099ac53f6b)
+- 我的安全视界观
+  - [ ] [AI渗透：新手怎么用AI做渗透？](https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488329&idx=1&sn=f8dcd57d2a9d3843d12af81afa2d5de0)
 - 青衣十三楼飞花堂
-  - [ ] [中学阶段待定系数法求斐波那契数列通项公式](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490124&idx=1&sn=76755db5cb60591eaa2ab4d80c54d3a9)
+  - [ ] [NSFOCUS旧友记--没有红阳这顿饭，这个家得散](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490130&idx=1&sn=0ae8f2cf91b6998a6ff4d58147e12e02)
+- 黑鸟
+  - [ ] [比特币加密体系为何依然安全](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190259&idx=1&sn=bee02dc8c0a6b4d5881ee855b15111a0)
 - 安全分析与研究
-  - [ ] [工具输出注入检测与净化](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497358&idx=1&sn=58dbeeb1056d342f3211f9904d7611bc)
+  - [ ] [多模态注入跨通道攻击面分析](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497359&idx=1&sn=bbe7f63ecc5d5181efe588524fe054ed)
+- 网络空间安全科学学报
+  - [ ] [【喜报】我刊编委翁健教授荣获何梁何利基金科学与技术创新奖](https://mp.weixin.qq.com/s?__biz=MzI0NjU2NDMwNQ==&mid=2247510613&idx=1&sn=c6300720035720a43613b12b303820b3)
 - 安全圈
-  - [ ] [【安全圈】NSA一句AI警告，谷歌Mozilla弃用P-256：半数证书要换代](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=3&sn=359cc11d57de5395cc652eee165a7ab1)
-  - [ ] [【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=2&sn=d79a15eb258766695db6938e5a6bdb47)
-  - [ ] [【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=1&sn=aa0b2f1c19e1fcd6c3e1c5d66a024d85)
-- 看雪学苑
-  - [ ] [30小时玩转 CTF！名校冠军讲师带队，多校多企业采购](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625169&idx=2&sn=aee56d52df26b0c7fc341316479967be)
-  - [ ] [七神分析之还原篇](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625169&idx=1&sn=ed82d01c5e3d7d745cd8223f37aa7edb)
-- 极客公园
-  - [ ] [IF 2027 第一日「高光」时刻](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118258&idx=1&sn=ff83073777fd5e0d53f2b6cb03d9f6cc)
-  - [ ] [刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118192&idx=1&sn=dbda834f080128c18a14c5f07506f1d1)
-  - [ ] [用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118142&idx=1&sn=b68bd1a82439d2f6c970ca229fb79a0d)
-- OneV's Den
-  - [ ] [一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）](https://onevcat.com/2026/12/surviving-large-codebases-1/)
-- Jimmy Song – Jimmy Song's Blog
-  - [ ] [Ecosystem and Tomb: How Projects Connect, and How They Die](https://jimmysong.io/blog/ai-native-landscape-ecosystem/)
+  - [ ] [【安全圈】谷歌反重力新增支持港澳，港区订阅可直接用](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=3&sn=3cadaefc2f5e7a33e198408b04d97ad2)
+  - [ ] [【安全圈】6亿条AI假数据守株待兔，漏洞网站专钓黑产](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=2&sn=1f36ab5f877c5bdadd08a3312ddfeac1)
+  - [ ] [【安全圈】Chrome明年3月起不再信任P-256证书，海量网站需换证](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=1&sn=56140e0ac72b77ffd6a19547ae4dca1c)
 - 安全行者老霍
-  - [ ] [Anthropic 搭建蜜罐，测试 AI 智能体是否会突破沙箱](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487038&idx=1&sn=033b378e511a4fdc63ed25269eb50b73)
-- Lu Shuyu's NoteBook
-  - [ ] [So MiniMax M4 distilled. Then what? / Minimax M4蒸馏了，然后呢？](https://blog.lushuyu.site/651.html)
+  - [ ] [AI 网络防火墙：为什么传统安全必须进化](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487049&idx=1&sn=259d0620077b750a026f25a8791cbaf3)
+- 丁爸 情报分析师的工具箱
+  - [ ] [【资源】一些情报相关网站汇总](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158154&idx=2&sn=08a6a6148595020ded8d8285a3effb32)
+  - [ ] [【开源报告】越南情报机构深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158154&idx=1&sn=4e97d2f40283465138fb9ac85317386f)
+- 极客公园
+  - [ ] [IF 2027 次日高光：未来就在新产品里](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118312&idx=1&sn=a777b199ee2d567cf38f7f516c023f3e)
+  - [ ] [当好产品开始懂得「分寸感」：2026 年度极客最爱好物](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118292&idx=1&sn=8fce8b3e5c7e3007468855850742ad48)
+- est の 输入 输出和出入
+  - [ ] [黄仁勋：我从不搞末位淘汰](https://blog.est.im/2026/stdin-24)
+- GeekPlux
+  - [ ] [Not Today, So Today](https://geekplux.com/posts/not-today-so-today/)
+- Nicksxs's Blog
+  - [ ] [RTX 3060 6GB 笔记本实测 Qwen4-35B-A3B：两轮显存调优、真实小坑与 64K 估算](https://nicksxs.me/2026/12/06/RTX3060-6GB%E6%98%BE%E5%AD%98%E5%AE%9E%E6%B5%8B-Qwen4-35B-A3B/)
+- Yiran's Blog
+  - [ ] [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/)
+- 刘拾柒的个人博客
+  - [ ] [爆款标题的 5 种套路和 1 个公式：我让 AI 从 4000 篇文章总结了一个 skill](https://blog.diqigan.cn/posts/coding/ai/catchy-title-skill-from-4000-posts.html)
+- 老范讲故事｜AI、大模型与商业世界的故事
+  - [ ] [哈利波特女版马尔福爆火后，讲故事才是本事](https://lukefan.com/2026/12/06/harry-potter-female-malfoy-ai-storytelling/)
+- 中文博客 on 范叶亮 | Leo Van
+  - [ ] [指标异动归因分析](https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-2-basic-method/)
+- 懒得勤快的博客_互联网分享精神
+  - [ ] [广告拦截专家 Adguard for Mac v2.20.4 TNT正式学习版](https://masuit.net/1613)
+- 维基萌
+  - [ ] [《超时空辉夜姬》的圣地巡礼夜晚版](https://www.wikimoe.com/post/t-tpm7lyvp)
 - SEISAMUSE
-  - [ ] [卷土重来](https://www.seis-jun.xyz/blog/2026-12-06-Scrolls-of-Involution.html)
-  - [ ] [风骚律师s03e03](https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e03.html)
-  - [ ] [风骚律师s03e02](https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e02.html)
-- 失眠海峡
-  - [ ] [熊猫小A: 前两天深夜刷小红书，被广告带货了一本杂志：《新哲人 18：直面不确定性》。被带货...](https://blog.imalan.cn/archives/memo-20261205-2209/)
-- 土木坛子
-  - [ ] [相信人类的智慧和韧性](https://tumutanzi.com/archives/17664/)
-- JustZht's EchoChamber
-  - [ ] [2026.12.5](https://www.justzht.com/2026-12-5/)
-- Lei Mao's Log Book
-  - [ ] [2026 Midway Shelter Winter Run 10K 竞赛](https://leimao.github.io/life/2026-Midway-Shelter-Winter-Run-10K/)
-- whyes 的博客
-  - [ ] [EMERALD-2：靶免或单免都不能预防肝癌术后复发](http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab)
+  - [ ] [傻人傻福](https://www.seis-jun.xyz/blog/2026-12-07-God-Blesses-Fools.html)
+  - [ ] [风骚律师s03e04](https://www.seis-jun.xyz/blog/2026-12-06-better-call-saul-s03e04.html)
+- 游研社
+  - [ ] [《博德之门》设计总监：做游戏做到精疲力尽，我甚至开始讨厌同行](https://www.yystv.cn/p/14711)
+  - [ ] [不按常理出牌，这家工作室凭什么能拿下多个爆款？](https://www.yystv.cn/p/14714)
+  - [ ] [动视为《光环》单独成立全新工作室](https://www.yystv.cn/p/14713)
+  - [ ] [优化底层战斗系统，《王者荣耀世界》的新解法](https://www.yystv.cn/p/14712)
+  - [ ] [当一个人决定在Cozy游戏中“上班”](https://www.yystv.cn/p/14715)
+- 墙外看
+  - [ ] [【PrivateVPN怎么样】PrivateVPN中国详细使用测评](https://qiangwaikan.com/private-review/)
+  - [ ] [【蓝灯怎么样】蓝灯还能用吗？蓝灯中国测评](https://qiangwaikan.com/lantern/)
+  - [ ] [【NordVPN怎么样】NordVPN中国详细使用测评](https://qiangwaikan.com/nord-review/)
+  - [ ] [【Surfshark怎么样】Surfshark中国详细使用测评](https://qiangwaikan.com/surfshark-review/)
+  - [ ] [【PureVPN怎么样】PureVPN中国详细使用测评](https://qiangwaikan.com/pure-review/)
 - 拾月的博客
-  - [ ] [2026年11月拾遗](https://www.skyue.com/26120523.html)
-- 愆伏
-  - [ ] [2013，原来她们也在用](https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/)
+  - [ ] [秋天](https://www.skyue.com/26120623.html)
+- 王福强的个人博客：一个架构士的思考与沉淀
+  - [ ] [重温了《教父》系列](http://afoo.me/posts/2026-12-07-revisit-GodFather-series.html)
+- 运维咖啡吧
+  - [ ] [向云端｜西南自驾16 - 曲靖](https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html)
